@@ -1,10 +1,10 @@
 {
-  "runId": "20261202_091227",
-  "universeCount": 3698,
-  "fetchedCount": 3697,
-  "priceFilteredCount": 1412,
-  "filteredCount": 968,
-  "outputRows": 968,
+  "runId": "20261203_091231",
+  "universeCount": 3701,
+  "fetchedCount": 3701,
+  "priceFilteredCount": 1411,
+  "filteredCount": 979,
+  "outputRows": 979,
   "splitCount": 2,
   "cappedByVolume": false,
   "minVolumeThreshold": 10000,
@@ -12,9 +12,9 @@
   "maxTotalSymbols": 1000,
   "errorCount": 0,
   "rateLimitCount": 0,
-  "successRate": 0.9997295835586804,
+  "successRate": 1,
   "cacheHitCount": 0,
-  "yahooFetchTargetCount": 3698,
+  "yahooFetchTargetCount": 3701,
   "filters": {
     "PRICE_THRESHOLD": 1000,
     "MIN_VOLUME_THRESHOLD": 10000
