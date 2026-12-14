@@ -1,9 +1,9 @@
 {
-  "runId": "20261211_091228",
+  "runId": "20261214_091224",
   "universeCount": 3701,
   "fetchedCount": 3701,
-  "priceFilteredCount": 1410,
-  "filteredCount": 1005,
+  "priceFilteredCount": 1400,
+  "filteredCount": 1023,
   "outputRows": 1000,
   "splitCount": 2,
   "cappedByVolume": true,
