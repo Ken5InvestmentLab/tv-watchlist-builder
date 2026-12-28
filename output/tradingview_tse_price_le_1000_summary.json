@@ -1,9 +1,9 @@
 {
-  "runId": "20261225_091227",
+  "runId": "20261228_091231",
   "universeCount": 3701,
-  "fetchedCount": 3700,
-  "priceFilteredCount": 1378,
-  "filteredCount": 1094,
+  "fetchedCount": 3697,
+  "priceFilteredCount": 1354,
+  "filteredCount": 1110,
   "outputRows": 1000,
   "splitCount": 2,
   "cappedByVolume": true,
@@ -12,7 +12,7 @@
   "maxTotalSymbols": 1000,
   "errorCount": 0,
   "rateLimitCount": 0,
-  "successRate": 0.9997298027560119,
+  "successRate": 0.9989192110240476,
   "cacheHitCount": 0,
   "yahooFetchTargetCount": 3701,
   "filters": {
